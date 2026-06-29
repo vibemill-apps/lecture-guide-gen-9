@@ -158,3 +158,4 @@ with gr.Blocks(title="Lecture Study Guide Generator", theme=gr.themes.Default())
 
 if __name__ == "__main__":
     demo.launch()
+# not sure why
